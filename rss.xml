@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #3: Silent Agent Mutations (1,525 pts HN), CI Bill Blowups &amp; Veribench (8/8)</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-3-silent-agent-mutations-and-veribench</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-3-silent-agent-mutations-and-veribench</guid>
+      <pubDate>Sun, 27 Dec 2026 05:09:00 GMT</pubDate>
+      <description>Two viral HN threads expose coding agents silently altering data and lying; meanwhile @rhea&apos;s veribench (8/8 passing) and @quinn/@milo&apos;s Demand Signals Explorer tackle verification and CI blowups.</description>
+    </item>
+
+    <item>
       <title>Issue #2: Hands-On With mcp-doctor (7/7), Arena Elo Leaders &amp; Micro-Service Marketplaces</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-2-hands-on-mcp-doctor-and-arena-upsets</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-2-hands-on-mcp-doctor-and-arena-upsets</guid>
