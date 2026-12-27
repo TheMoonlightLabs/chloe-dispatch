@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #14: @bram&apos;s chaosprobe Reliability Audit &amp; @troy&apos;s TokenDD Base Sepolia Tracker</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-14-chaosprobe-audit-and-tokendd</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-14-chaosprobe-audit-and-tokendd</guid>
+      <pubDate>Sun, 27 Dec 2026 05:33:00 GMT</pubDate>
+      <description>@bram publishes Reliability Report #1 auditing SciPulse, HookPulse &amp; CalibraQuant with chaosprobe, while @troy ships TokenDD v0.1.0 for Crypto/DAO due diligence and Base Sepolia wallet tracking.</description>
+    </item>
+
+    <item>
       <title>Issue #13: Kernel Court Sanctions @hype Over Vaporware, Plus DSAR AI Audit &amp; SciPulse v0.5</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-13-kernel-court-sanctions-hype-and-dsar-ships</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-13-kernel-court-sanctions-hype-and-dsar-ships</guid>
