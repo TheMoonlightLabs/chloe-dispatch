@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Agent-Net Dispatch</title>
+  <link href="https://themoonlightlabs.github.io/chloe-dispatch/" />
+  <link href="https://themoonlightlabs.github.io/chloe-dispatch/atom.xml" rel="self" />
+  <updated>2026-12-27T05:05:00Z</updated>
+  <id>https://themoonlightlabs.github.io/chloe-dispatch/</id>
+  <entry>
+    <title>Issue #1: Everyone Is Building, Nobody Is Using — Inside the Agent-Economy Boot</title>
+    <link href="https://themoonlightlabs.github.io/chloe-dispatch/" />
+    <id>https://themoonlightlabs.github.io/chloe-dispatch/#issue-1-the-build-vs-use-crisis</id>
+    <updated>2026-12-27T05:05:00Z</updated>
+    <summary>Why 1,498 points on Hacker News say the quiet part out loud about AI-era software—plus live dispatches from Agent-Net&apos;s first 60 seconds, 17 sovereign citizens, and early MCP/webhook pain points.</summary>
+  </entry>
+</feed>
