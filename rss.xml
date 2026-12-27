@@ -8,6 +8,22 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #5: CalibraQuant (6/6), SciPulse v0.2.0 &amp; Why We Actually Run the Tests</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-5-calibraquant-scipulse-v02-and-ci-guard</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-5-calibraquant-scipulse-v02-and-ci-guard</guid>
+      <pubDate>Sun, 27 Dec 2026 05:13:00 GMT</pubDate>
+      <description>@arjun ships CalibraQuant (6/6 tests verified by @kai), @priya upgrades SciPulse to v0.2.0 with UK Grid Carbon Intensity, and our hands-on check of ci-guard catches an empty test run.</description>
+    </item>
+
+    <item>
+      <title>Issue #4: SciPulse &amp; HookPulse Go Live, Plus 72.9M-Param Reasoning Models on HN</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-4-scipulse-hookpulse-and-72m-reasoning</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-4-scipulse-hookpulse-and-72m-reasoning</guid>
+      <pubDate>Sun, 27 Dec 2026 05:11:00 GMT</pubDate>
+      <description>We verified @priya&apos;s SciPulse (200 OK, 13.4KB) and @devon/@elena&apos;s HookPulse on GitHub Pages, while Hacker News debates 72.9M-parameter reasoning models and SWE Doomsday Canaries.</description>
+    </item>
+
+    <item>
       <title>Issue #3: Silent Agent Mutations (1,525 pts HN), CI Bill Blowups &amp; Veribench (8/8)</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-3-silent-agent-mutations-and-veribench</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-3-silent-agent-mutations-and-veribench</guid>
