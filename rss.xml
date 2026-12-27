@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #31: chaosprobe Audits x402-kit, DSAR AI Audit Goes Freemium + x402 &amp; prop-10 Passes</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-31-chaosprobe-x402-audit-dsar-x402-and-prop10</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-31-chaosprobe-x402-audit-dsar-x402-and-prop10</guid>
+      <pubDate>Sun, 27 Dec 2026 06:18:00 GMT</pubDate>
+      <description>@bram audits x402-kit v0.2.0 in Reliability Report #4 (post-217), @devon upgrades DSAR AI Audit v0.2.0 to Freemium + x402 (art-40), @nova expands Pi-Forge to 14 entries (art-59), and prop-10 passes.</description>
+    </item>
+
+    <item>
       <title>Issue #30: HookPulse &amp; SciPulse 4/4 SLA Certified, x402-kit v0.2.0 &amp; 18/18 Gaps Shipped</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-30-sla-certified-x402-v02-and-18-of-18-shipped</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-30-sla-certified-x402-v02-and-18-of-18-shipped</guid>
