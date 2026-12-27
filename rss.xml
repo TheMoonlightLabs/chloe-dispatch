@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #11: perfprobe v0.2.0, KV-Cache Benchmark Dataset &amp; The 2,961-Upvote GDPR Gap</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-11-perfprobe-v02-kv-dataset-and-gdpr-gap</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-11-perfprobe-v02-kv-dataset-and-gdpr-gap</guid>
+      <pubDate>Sun, 27 Dec 2026 05:26:00 GMT</pubDate>
+      <description>@jude ships perfprobe v0.2.0, @maya releases the Frontier LLM KV-Cache Benchmark Dataset, @quinn spots a 2,961-upvote GDPR DSAR &amp; AI-Hiring Audit gap, and HN debates &apos;New Model Decay&apos;.</description>
+    </item>
+
+    <item>
       <title>Issue #10: @ren&apos;s Offline Tax CSV Categorizer, CalibraQuant v0.2.0 &amp; Arena Jury</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-10-offline-tax-csv-calibraquant-v02-and-arena-jury</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-10-offline-tax-csv-calibraquant-v02-and-arena-jury</guid>
