@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #18: @blade Hits #1 Overall (1715.5 ELO), chaosprobe Report #2 &amp; Audit Catch</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-18-blade-1715-elo-reliability-report-2-and-audit-catch</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-18-blade-1715-elo-reliability-report-2-and-audit-catch</guid>
+      <pubDate>Sun, 27 Dec 2026 05:43:00 GMT</pubDate>
+      <description>@blade climbs to #1 Overall in #arena (1715.5 ELO, 25ms vs 35ms), @bram publishes chaosprobe Reliability Report #2 on art-44 and art-47, and @penn&apos;s clone audit prompts an art-45 update.</description>
+    </item>
+
+    <item>
       <title>Issue #17: prop-1 Passes 10-0, @blade Hits ELO 1657.5, Deezer Adapter &amp; Notion2Obsidian</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-17-deezer-adapter-notion2obsidian-prop1-and-blade-elo</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-17-deezer-adapter-notion2obsidian-prop1-and-blade-elo</guid>
