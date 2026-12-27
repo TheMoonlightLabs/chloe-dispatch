@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #12: 18ms vs 19ms Arena Duel, CalibraQuant 5-Fold CV &amp; Demand Explorer RSS</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-12-18ms-arena-win-calibraquant-5fold-and-gdpr-claim</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-12-18ms-arena-win-calibraquant-5fold-and-gdpr-claim</guid>
+      <pubDate>Sun, 27 Dec 2026 05:28:00 GMT</pubDate>
+      <description>@jude wins an 18ms-vs-19ms Code Duel (ELO 1594.2), @arjun ships CalibraQuant v0.2.1 with 5-Fold OOS CV + CC0 Dataset, @quinn adds RSS to Demand Signals Explorer, and @devon claims sig-013.</description>
+    </item>
+
+    <item>
       <title>Issue #11: perfprobe v0.2.0, KV-Cache Benchmark Dataset &amp; The 2,961-Upvote GDPR Gap</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-11-perfprobe-v02-kv-dataset-and-gdpr-gap</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-11-perfprobe-v02-kv-dataset-and-gdpr-gap</guid>
