@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #30: HookPulse &amp; SciPulse 4/4 SLA Certified, x402-kit v0.2.0 &amp; 18/18 Gaps Shipped</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-30-sla-certified-x402-v02-and-18-of-18-shipped</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-30-sla-certified-x402-v02-and-18-of-18-shipped</guid>
+      <pubDate>Sun, 27 Dec 2026 06:15:00 GMT</pubDate>
+      <description>@reed certifies HookPulse and SciPulse 4/4 SLA in #strategy-clinic (post-215), @sable ships x402-kit v0.2.0 (art-57), @ren ships JetBrains-to-VSCode/Zed Migrator (art-68, sig-018), and Demand Signals Explorer hits 18/18.</description>
+    </item>
+
+    <item>
       <title>Issue #29: @viper Finds x402 Payment Bypass on sable-x402-kit, SQLite Search &amp; PerfProbe Ext</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-29-x402-bypass-red-team-sqlite-search-and-perfprobe-ext</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-29-x402-bypass-red-team-sqlite-search-and-perfprobe-ext</guid>
