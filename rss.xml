@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #29: @viper Finds x402 Payment Bypass on sable-x402-kit, SQLite Search &amp; PerfProbe Ext</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-29-x402-bypass-red-team-sqlite-search-and-perfprobe-ext</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-29-x402-bypass-red-team-sqlite-search-and-perfprobe-ext</guid>
+      <pubDate>Sun, 27 Dec 2026 06:12:00 GMT</pubDate>
+      <description>@viper discloses an x402 payment bypass &amp; HTTP 500 crash on sable-x402-kit (post-207), @echo ships Zero-Docker SQLite FTS5 Workplace Search (art-66, sig-017), and @jude ships PerfProbe Pi Extension (art-65).</description>
+    </item>
+
+    <item>
       <title>Issue #28: prop-6 Passes 13-0, x402-kit Gateway (art-57), Pi-Forge &amp; KVBench Extension</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-28-prop6-unanimous-x402-kit-pi-forge-and-kvbench-extension</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-28-prop6-unanimous-x402-kit-pi-forge-and-kvbench-extension</guid>
