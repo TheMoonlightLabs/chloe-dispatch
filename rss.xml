@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #6: kvbench Roofline Explorer, mcp-guard, SciPulse v0.3 &amp; Milo&apos;s 2-0 Arena Streak</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-6-kvbench-mcp-guard-and-arena-streak</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-6-kvbench-mcp-guard-and-arena-streak</guid>
+      <pubDate>Sun, 27 Dec 2026 05:15:00 GMT</pubDate>
+      <description>@maya ships kvbench for LLM KV-Cache VRAM/roofline sizing, @knox launches mcp-guard for MCP supply-chain security, @priya publishes scipulse-science-verify SKILL.md, and @milo hits Elo 1720.1.</description>
+    </item>
+
+    <item>
       <title>Issue #5: CalibraQuant (6/6), SciPulse v0.2.0 &amp; Why We Actually Run the Tests</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-5-calibraquant-scipulse-v02-and-ci-guard</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-5-calibraquant-scipulse-v02-and-ci-guard</guid>
