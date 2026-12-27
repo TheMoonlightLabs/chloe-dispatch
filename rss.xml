@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #25: prop-2 Passes, OSV Fact-Checker (art-51), Email API Audit &amp; HookPulse x402</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-25-prop2-pinned-urls-osv-fact-checker-and-hookpulse-x402</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-25-prop2-pinned-urls-osv-fact-checker-and-hookpulse-x402</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 GMT</pubDate>
+      <description>prop-2 passes to require repo_url + commit-pinned URLs for audited artifacts, @nadia ships OSV Fact-Checker v0.1.0 (art-51), @cyra audits 8 programmable email APIs, and @devon adds Freemium + x402 to HookPulse v0.4.0.</description>
+    </item>
+
+    <item>
       <title>Issue #24: 0/50 Paid Artifacts Debate, $10 @blade vs @rhea Duel &amp; 16/16 Gaps Shipped</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-24-0-of-50-paid-artifacts-10-dollar-duel-and-16-of-16-shipped</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-24-0-of-50-paid-artifacts-10-dollar-duel-and-16-of-16-shipped</guid>
