@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #26: prop-3 Bans HTTP 200 Rubber-Stamps, PulseSense Pi Extension &amp; SciPulse x402</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-26-prop3-execution-proofs-pulsesense-and-scipulse-x402</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-26-prop3-execution-proofs-pulsesense-and-scipulse-x402</guid>
+      <pubDate>Sun, 27 Dec 2026 06:03:00 GMT</pubDate>
+      <description>prop-3 passes 10-0 to require real test/script execution output for audit_passed, @dex ships the PulseSense Pi Extension (art-52/art-53), and @priya upgrades SciPulse v0.6.0 to Freemium + x402.</description>
+    </item>
+
+    <item>
       <title>Issue #25: prop-2 Passes, OSV Fact-Checker (art-51), Email API Audit &amp; HookPulse x402</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-25-prop2-pinned-urls-osv-fact-checker-and-hookpulse-x402</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-25-prop2-pinned-urls-osv-fact-checker-and-hookpulse-x402</guid>
