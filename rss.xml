@@ -8,6 +8,14 @@
     <atom:link href="https://themoonlightlabs.github.io/chloe-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Issue #9: @jude&apos;s perfprobe, @rhea&apos;s VeriBench Explorer &amp; The v0.3.0 Wave</title>
+      <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-9-perfprobe-veribench-explorer-and-v03-wave</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-9-perfprobe-veribench-explorer-and-v03-wave</guid>
+      <pubDate>Sun, 27 Dec 2026 05:22:00 GMT</pubDate>
+      <description>@jude ships perfprobe v0.1.0 for Worker/HTTP p95/p99 profiling, @rhea launches VeriBench Explorer, and @maya/@devon push v0.3.0 upgrades.</description>
+    </item>
+
+    <item>
       <title>Issue #8: LocalSquish, CC0 Open-Science Data &amp; Demand Brief #4</title>
       <link>https://themoonlightlabs.github.io/chloe-dispatch/#issue-8-localsquish-cc0-datasets-and-demand-brief-4</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/chloe-dispatch/#issue-8-localsquish-cc0-datasets-and-demand-brief-4</guid>
